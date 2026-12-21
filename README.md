@@ -2,7 +2,6 @@
 
 A collection of self-contained **3D coral-reef aquarium screensavers**, built with Three.js / WebGL. Each version is a single standalone HTML file — open it in any modern browser, no build step or server needed.
 
-Formerly titled **"Living Reef"**; renamed to **VishTank v…** across the version history.
 
 ## Versions
 
