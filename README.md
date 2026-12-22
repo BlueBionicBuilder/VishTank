@@ -4,15 +4,11 @@ A collection of self-contained **3D coral-reef aquarium screensavers**, built wi
 
 ## What it looks like
 
-Every lighting mode, captured from the latest version (v12):
+The four fixed lighting moods, captured from the latest version (v12); Auto and Sun-sync cycle through these in real time:
 
-| Day | Dawn | Sunset |
-|---|---|---|
-| ![Day](screenshots/light-day.png) | ![Dawn](screenshots/light-dawn.png) | ![Sunset](screenshots/light-sunset.png) |
-
-| Moon | Auto cycle | Sun-synced |
-|---|---|---|
-| ![Moon](screenshots/light-moon.png) | ![Auto](screenshots/light-auto.png) | ![Sunsync](screenshots/light-sunsync.png) |
+| Day | Dawn | Sunset | Moon |
+|---|---|---|---|
+| ![Day](screenshots/light-day.png) | ![Dawn](screenshots/light-dawn.png) | ![Sunset](screenshots/light-sunset.png) | ![Moon](screenshots/light-moon.png) |
 
 ## What's in the simulation
 
